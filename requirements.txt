@@ -1,0 +1,7 @@
+streamlit>=1.50,<2.0
+mysql-connector-python>=9.0
+bcrypt>=4.1
+pandas>=2.2
+plotly>=5.22
+python-dotenv>=1.0
+pytest>=8.0

@@ -1,0 +1,25 @@
+# Optional: run MySQL 8 in Docker instead of installing it.
+#   docker compose up -d
+# Values come from your .env file (DB_USER must not be "root" here).
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: sentinel-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
+      MYSQL_DATABASE: ${DB_NAME:-sentinel_db}
+      MYSQL_USER: ${DB_USER:-sentinel_app}
+      MYSQL_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+    ports:
+      - "${DB_PORT:-3306}:3306"
+    volumes:
+      - sentinel_mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  sentinel_mysql_data:
