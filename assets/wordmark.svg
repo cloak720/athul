@@ -1,0 +1,12 @@
+<svg viewBox="0 0 260 64" xmlns="http://www.w3.org/2000/svg" width="260" height="64">
+  <defs>
+    <linearGradient id="wg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4 8 13v17c0 15 10.4 26.6 24 30 13.6-3.4 24-15 24-30V13L32 4z" fill="#0f1a2f" stroke="url(#wg)" stroke-width="3"/>
+  <circle cx="32" cy="31" r="11" fill="none" stroke="url(#wg)" stroke-width="2.5"/>
+  <circle cx="32" cy="31" r="4" fill="#22c55e"/>
+  <path d="M32 16v5M32 41v5M17 31h5M42 31h5" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  <text x="72" y="40" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="6" fill="#e2e8f0">SENTINEL</text>
+</svg>
